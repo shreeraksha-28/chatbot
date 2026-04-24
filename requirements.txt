@@ -1,0 +1,7 @@
+streamlit
+langchain
+langchain-google-genai
+faiss-cpu
+pandas
+python-dotenv
+sentence-transformers
